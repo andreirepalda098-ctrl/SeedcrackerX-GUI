@@ -32,6 +32,8 @@
     "fabric-api-base": "*",
     "fabric-transitive-access-wideners-v1": "*",
     "fabric-command-api-v2": "*",
+    "fabric-key-binding-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*",
     "fabric-rendering-v1": "*",
     "fabric-resource-loader-v0": "*",
     "fabric-resource-loader-v1": "*",

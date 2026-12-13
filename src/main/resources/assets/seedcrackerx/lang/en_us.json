@@ -1,5 +1,7 @@
 {
   "title": "Seed Cracker X",
+  "key.seedcrackerx.open": "Open Seed Cracker screen",
+  "key.category.seedcrackerx.main": "Seed Cracker X",
   "settings": "Settings",
   "settings.active": "Active",
   "settings.database": "Send 10+ player server seeds to the database",
