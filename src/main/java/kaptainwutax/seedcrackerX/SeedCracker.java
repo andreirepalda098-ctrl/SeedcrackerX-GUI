@@ -5,6 +5,7 @@ import kaptainwutax.seedcrackerX.api.SeedCrackerAPI;
 import kaptainwutax.seedcrackerX.config.Config;
 import kaptainwutax.seedcrackerX.cracker.storage.DataStorage;
 import kaptainwutax.seedcrackerX.finder.FinderQueue;
+import kaptainwutax.seedcrackerX.gui.SeedGui;
 import kaptainwutax.seedcrackerX.init.ClientCommands;
 import kaptainwutax.seedcrackerX.util.Database;
 import net.fabricmc.api.ModInitializer;
@@ -35,6 +36,8 @@ public class SeedCracker implements ModInitializer {
         FinderQueue.registerEvents();
 
         ClientCommandRegistrationCallback.EVENT.register((dispatcher, registryAccess) -> ClientCommands.registerCommands(dispatcher));
+
+        SeedGui.init();
 
         Database.fetchSeeds();
     }
